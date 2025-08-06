@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--primary color-->
+    <color name="black">#C8C9D5</color>
+    <!--secondary color-->
+    <color name="white">#303F9F</color>
+    <!--ascent color-->
+    <color name ="simplebackgroundcoclor">#1976D2</color>
+</resources>

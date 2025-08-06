@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A26B17"
+
+    >
+
+    <com.google.android.material.floatingactionbutton.FloatingActionButton
+        android:id="@+id/floatingActionButton"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:clickable="true"
+        app:backgroundTint="#E1FFA000"
+        app:srcCompat="?attr/actionModeCloseDrawable"
+        tools:layout_editor_absoluteX="16dp"
+        tools:context=".signup"
+        tools:layout_editor_absoluteY="16dp"/>
+
+    <ImageView
+        android:id="@+id/imageView9"
+        android:layout_width="477dp"
+        android:layout_height="344dp"
+        app:srcCompat="@drawable/squre"
+        tools:layout_editor_absoluteX="-33dp"
+        tools:layout_editor_absoluteY="-48dp" />
+
+    <EditText
+        android:id="@+id/editTextText3"
+        android:layout_width="306dp"
+        android:layout_height="46dp"
+        android:ems="10"
+        android:fontFamily="sans-serif-black"
+        android:inputType="text"
+        android:text="Email"
+        tools:layout_editor_absoluteX="48dp"
+        tools:layout_editor_absoluteY="361dp" />
+
+    <EditText
+        android:id="@+id/editTextText4"
+        android:layout_width="305dp"
+        android:layout_height="42dp"
+        android:ems="10"
+        android:fontFamily="sans-serif-black"
+        android:inputType="text"
+        android:text="Password"
+        tools:layout_editor_absoluteX="48dp"
+        tools:layout_editor_absoluteY="440dp" />
+
+    <Button
+        android:id="@+id/button5"
+        android:layout_width="244dp"
+        android:layout_height="41dp"
+        android:background="@drawable/strbutton"
+        android:fontFamily="sans-serif-black"
+        android:text="Sign In"
+        tools:layout_editor_absoluteX="93dp"
+        tools:layout_editor_absoluteY="547dp" />
+
+    <ImageView
+        android:id="@+id/imageView10"
+        android:layout_width="129dp"
+        android:layout_height="142dp"
+        app:srcCompat="@drawable/profile"
+        tools:layout_editor_absoluteX="140dp"
+        tools:layout_editor_absoluteY="168dp" />
+
+    <TextView
+        android:id="@+id/textView10"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:fontFamily="sans-serif-black"
+        android:text="Sign Up"
+        android:textColor="@color/black"
+        android:textSize="34sp"
+        app:layout_constraintEnd_toStartOf="@+id/imageView9"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toEndOf="@+id/imageView9"
+        tools:layout_editor_absoluteY="60dp" />
+
+    <ImageView
+        android:id="@+id/imageView11"
+        android:layout_width="43dp"
+        android:layout_height="32dp"
+        app:srcCompat="@drawable/apple"
+        tools:layout_editor_absoluteX="140dp"
+        tools:layout_editor_absoluteY="654dp" />
+
+    <ImageView
+        android:id="@+id/imageView12"
+        android:layout_width="25dp"
+        android:layout_height="37dp"
+        app:srcCompat="@drawable/google"
+        tools:layout_editor_absoluteX="324dp"
+        tools:layout_editor_absoluteY="654dp" />
+
+    <TextView
+        android:id="@+id/textView11"
+        android:layout_width="82dp"
+        android:layout_height="34dp"
+        android:fontFamily="sans-serif-black"
+        android:text="Continue with"
+        android:textSize="13sp"
+        android:gravity="center"
+        android:textColor="@color/black"
+        tools:layout_editor_absoluteX="64dp"
+        tools:layout_editor_absoluteY="656dp" />
+
+    <TextView
+        android:id="@+id/textView12"
+        android:layout_width="88dp"
+        android:layout_height="33dp"
+        android:fontFamily="sans-serif-black"
+        android:gravity="center"
+        android:text="Continue with"
+        android:textColor="@color/black"
+        android:textSize="13sp"
+        tools:layout_editor_absoluteX="236dp"
+        tools:layout_editor_absoluteY="657dp" />
+</androidx.constraintlayout.widget.ConstraintLayout>

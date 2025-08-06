@@ -1,0 +1,60 @@
+X<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#A26B17">
+
+    <TextView
+        android:id="@+id/textView21"
+        android:layout_width="282dp"
+        android:layout_height="120dp"
+        android:fontFamily="@font/robotoblack"
+        android:gravity="center"
+        android:text="Fuel Your Practice with the Right Nutrition"
+        android:textColor="@color/black"
+        android:textSize="25dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.496"
+        app:layout_constraintStart_toStartOf="parent"
+        tools:layout_editor_absoluteY="32dp" />
+
+    <TextView
+        android:id="@+id/textView22"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:layout_editor_absoluteX="150dp"
+        tools:layout_editor_absoluteY="600dp" />
+
+    <TextView
+        android:id="@+id/textView23"
+        android:layout_width="304dp"
+        android:layout_height="209dp"
+        android:fontFamily="@font/afacad"
+        android:gravity="center"
+        android:text="Discover how balanced nutrition can enhance your yoga practice. Receive daily tips on what to eat before and after your sessions to maximize energy and recovery."
+        android:textColor="#C5C7CA"
+        android:textSize="21dp"
+        tools:layout_editor_absoluteX="42dp"
+        tools:layout_editor_absoluteY="413dp" />
+
+    <Button
+        android:id="@+id/button9"
+        android:layout_width="86dp"
+        android:layout_height="37dp"
+        android:background="@drawable/strbutton"
+        android:fontFamily="@font/robotoblack"
+        android:text="Continue"
+        tools:layout_editor_absoluteX="270dp"
+        tools:layout_editor_absoluteY="657dp" />
+
+    <ImageView
+        android:id="@+id/imageView5"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:srcCompat="@drawable/nutrionscreenimage"
+        tools:layout_editor_absoluteX="0dp"
+        tools:layout_editor_absoluteY="63dp" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
